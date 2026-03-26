@@ -13,3 +13,5 @@ elif imc < 30:
     print("Sobrepeso")
 else:
     print("Obesidade")
+
+print("Cálculo finalizado")
